@@ -1,8 +1,8 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-28T17:57:24.234Z",
-  "updatedAtHKT": "29/11/2026 上午1:57:24",
-  "priceWatchCount": 2753,
+  "updatedAt": "2026-11-29T06:41:40.203Z",
+  "updatedAtHKT": "29/11/2026 下午2:41:40",
+  "priceWatchCount": 2756,
   "jetsoCount": 25,
   "priceWatch": [
     {
@@ -13184,6 +13184,78 @@
       ]
     },
     {
+      "code": "P000003980",
+      "brand": "佳之選",
+      "name": "朱古力忌廉威化餅 200克",
+      "category": "糖果 / 餅乾 / 小食",
+      "prices": [
+        {
+          "store": "PARKNSHOP",
+          "price": "12.90"
+        }
+      ],
+      "offers": [
+        {
+          "store": "PARKNSHOP",
+          "text": "買2件慳$6.30"
+        }
+      ]
+    },
+    {
+      "code": "P000004170",
+      "brand": "佳之選",
+      "name": "檸檬味忌廉威化餅 200克",
+      "category": "糖果 / 餅乾 / 小食",
+      "prices": [
+        {
+          "store": "PARKNSHOP",
+          "price": "12.90"
+        }
+      ],
+      "offers": [
+        {
+          "store": "PARKNSHOP",
+          "text": "買2件慳$6.30"
+        }
+      ]
+    },
+    {
+      "code": "P000003979",
+      "brand": "佳之選",
+      "name": "花生威化餅 200克",
+      "category": "糖果 / 餅乾 / 小食",
+      "prices": [
+        {
+          "store": "PARKNSHOP",
+          "price": "12.90"
+        }
+      ],
+      "offers": [
+        {
+          "store": "PARKNSHOP",
+          "text": "買2件慳$6.30"
+        }
+      ]
+    },
+    {
+      "code": "P000004171",
+      "brand": "佳之選",
+      "name": "士多啤梨忌廉威化餅 200克",
+      "category": "糖果 / 餅乾 / 小食",
+      "prices": [
+        {
+          "store": "PARKNSHOP",
+          "price": "12.90"
+        }
+      ],
+      "offers": [
+        {
+          "store": "PARKNSHOP",
+          "text": "買2件慳$6.30"
+        }
+      ]
+    },
+    {
       "code": "P000003647",
       "brand": "旺旺",
       "name": "黑白配 (朱古力捲香草味) 60克",
@@ -21582,19 +21654,6 @@
           "text": "買3件$33.00"
         }
       ]
-    },
-    {
-      "code": "P000003964",
-      "brand": "金御膳",
-      "name": "回鍋肉 198克",
-      "category": "米 / 食油 / 罐頭 / 蔬果 / 肉類",
-      "prices": [
-        {
-          "store": "PARKNSHOP",
-          "price": "15.50"
-        }
-      ],
-      "offers": []
     },
     {
       "code": "P000000917",
@@ -67393,6 +67452,48 @@
   ],
   "jetso": [
     {
+      "title": "龍豐：每週精選推廣（30/11-6/12）",
+      "link": "http://www.jetsoclub.com/2026/11/3011-612.html",
+      "pubDate": "2026-11-29T05:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "OK便利店：會員至抵價（至2/12）",
+      "link": "http://www.jetsoclub.com/2026/11/ok212.html",
+      "pubDate": "2026-11-29T03:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "美心MX：鴛鴦臘腸蒸飯 / 養生蜜飲",
+      "link": "http://www.jetsoclub.com/2026/11/mx_0358181511.html",
+      "pubDate": "2026-11-29T02:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "AEON：聖誕蛋糕（至18/12）",
+      "link": "http://www.jetsoclub.com/2026/11/aeon1812.html",
+      "pubDate": "2026-11-29T01:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "樓上 / 位元堂：最新優惠（29/11）",
+      "link": "http://www.jetsoclub.com/2026/11/2911_0841158067.html",
+      "pubDate": "2026-11-28T23:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "百佳超級市場最新優惠（29/11）",
+      "link": "http://www.jetsoclub.com/2026/11/2911.html",
+      "pubDate": "2026-11-28T22:58:08.657Z",
+      "content": ""
+    },
+    {
+      "title": "萬寧：今日出位價（29/11）",
+      "link": "http://www.jetsoclub.com/2026/11/2911_0221053505.html",
+      "pubDate": "2026-11-28T22:26:00.000Z",
+      "content": ""
+    },
+    {
       "title": "Uniqlo：暖遊冬日 限定優惠（至3/12）",
       "link": "http://www.jetsoclub.com/2026/11/uniqlo-312.html",
       "pubDate": "2026-11-28T06:41:37.438Z",
@@ -67498,48 +67599,6 @@
       "title": "德國寶 German Pool：Megabox店 震撼開倉 1折起（28/11-6/12）",
       "link": "http://www.jetsoclub.com/2026/11/german-poolmegabox-12811-612.html",
       "pubDate": "2026-11-27T07:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "東海堂：全新「小紅莓多穀圈」",
-      "link": "http://www.jetsoclub.com/2026/11/blog-post_324.html",
-      "pubDate": "2026-11-27T06:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "AEON：Black Friday 限時放題（28-29/11）",
-      "link": "http://www.jetsoclub.com/2026/11/aeonblack-friday-28-2911.html",
-      "pubDate": "2026-11-27T05:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "六合彩：估計頭獎基金 $1.02億（28/11）",
-      "link": "http://www.jetsoclub.com/2026/11/1022811.html",
-      "pubDate": "2026-11-27T05:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "MOS Burger：Black Friday 限時優惠套餐（至29/11）",
-      "link": "http://www.jetsoclub.com/2026/11/mos-burgerblack-friday-2911.html",
-      "pubDate": "2026-11-27T04:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "昂坪360：港人限定 $88來回纜車門票（至30/11）",
-      "link": "http://www.jetsoclub.com/2026/11/360-883011.html",
-      "pubDate": "2026-11-27T04:27:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "千色 Citistore：今期熱賣推介（至28/12）",
-      "link": "http://www.jetsoclub.com/2026/11/citistore2812.html",
-      "pubDate": "2026-11-27T04:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "7-Eleven：5天限定（至1/12）",
-      "link": "http://www.jetsoclub.com/2026/11/7-eleven5112.html",
-      "pubDate": "2026-11-27T03:30:00.000Z",
       "content": ""
     }
   ]
