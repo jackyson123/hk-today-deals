@@ -31,6 +31,13 @@ const INITIAL: CatalogState = {
 const CACHE_MS = 5 * 60 * 1000;
 let cache: { at: number; state: CatalogState } | null = null;
 
+/** 瀏覽器嘅英文錯誤訊息轉做香港用語 */
+function friendlyError(message: string): string {
+  if (/abort|timeout/i.test(message)) return '連線逾時';
+  if (/failed to fetch|networkerror|load failed|network request failed/i.test(message)) return '連線失敗';
+  return message;
+}
+
 /** 拉 hk-deals 嘅 Supabase 優惠庫；連唔到就退返 Jetso Club RSS */
 export function useCatalogDeals(items: JetsoItem[]) {
   const [state, setState] = useState<CatalogState>(() =>
@@ -76,6 +83,7 @@ export function useCatalogDeals(items: JetsoItem[]) {
       } catch (error) {
         if (!alive) return;
         const message = error instanceof Error ? error.message : '連線失敗';
+        const reason = friendlyError(message);
         const fallbackItems = itemsRef.current;
         if (fallbackItems.length > 0) {
           const deals = catalogFromJetso(fallbackItems);
@@ -84,12 +92,12 @@ export function useCatalogDeals(items: JetsoItem[]) {
             deals,
             expiredCount: 0,
             updatedAt: '',
-            error: message,
+            error: reason,
           };
           cache = { at: Date.now(), state: next };
           setState(next);
         } else {
-          setState({ status: 'empty', deals: [], expiredCount: 0, updatedAt: '', error: message });
+          setState({ status: 'empty', deals: [], expiredCount: 0, updatedAt: '', error: reason });
         }
       } finally {
         clearTimeout(timer);
