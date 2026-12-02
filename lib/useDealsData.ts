@@ -1,14 +1,13 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { decodeDataset, decodeHistory, decodeJetso } from '@/lib/decode';
+import { decodeDataset, decodeHistory } from '@/lib/decode';
 import { buildSearchIndex } from '@/lib/search';
-import type { Dataset, JetsoItem, PriceHistory } from '@/lib/types';
+import type { Dataset, PriceHistory } from '@/lib/types';
 
 interface DealsState {
   dataset: Dataset | null;
   history: PriceHistory | null;
-  jetso: JetsoItem[];
   loading: boolean;
   error: string | null;
 }
@@ -17,7 +16,6 @@ export function useDealsData() {
   const [state, setState] = useState<DealsState>({
     dataset: null,
     history: null,
-    jetso: [],
     loading: true,
     error: null,
   });
@@ -33,17 +31,13 @@ export function useDealsData() {
         if (!res.ok) throw new Error(`貨品資料載入失敗（${res.status}）`);
         const dataset = decodeDataset(await res.json());
         if (!alive) return;
-        setState({ dataset, history: null, jetso: [], loading: false, error: null });
+        setState({ dataset, history: null, loading: false, error: null });
 
-        const [historyRes, jetsoRes] = await Promise.all([
-          fetch('/data/derived/history.json'),
-          fetch('/data/derived/jetso.json'),
-        ]);
-
+        // 優惠目錄由 JetsoPanel 自己讀 /data/derived/jetso.json，唔使喺呢度重複拉
+        const historyRes = await fetch('/data/derived/history.json');
         const history = historyRes.ok ? decodeHistory(await historyRes.json()) : null;
-        const jetso = jetsoRes.ok ? decodeJetso(await jetsoRes.json()) : [];
         if (!alive) return;
-        setState((prev) => ({ ...prev, history, jetso, loading: false }));
+        setState((prev) => ({ ...prev, history, loading: false }));
       } catch (error) {
         if (!alive) return;
         setState((prev) => ({

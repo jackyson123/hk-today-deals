@@ -1,8 +1,9 @@
 import { expect, test, type Page } from '@playwright/test';
+import { buildCatalog, hkToday } from '../../lib/dealsCatalog';
 
 /**
- * 「優惠情報」＝ 合併 hk-deals 綜合優惠庫之後嘅版本。
- * Supabase 用 route mock，避免測試受真實網絡影響；另有一個 case 測後備模式。
+ * 「優惠情報」＝ build 時由 dealsHistory 整理出嚟嘅靜態目錄（public/data/derived/jetso.json）。
+ * 測試用 route mock 餵固定資料，避免受每日真實資料影響；另有一個 case 測後備模式。
  */
 
 function isMobile(projectName: string) {
@@ -133,28 +134,40 @@ function rawDeals() {
 
 const LIVE_COUNT = 8; // 9 行減 1 行過期
 
-async function mockSupabase(page: Page, rows: unknown[] = rawDeals()) {
-  await page.route(/\/rest\/v1\/deals/, (route) =>
+/** build-derived.js 會產生同一形狀嘅檔：{ date, updatedAt, expiredHidden, deals } */
+function catalogPayload() {
+  const today = hkToday();
+  const { deals, expiredCount } = buildCatalog(rawDeals(), today);
+  return {
+    date: today.iso,
+    updatedAt: isoStamp(2),
+    expiredHidden: expiredCount,
+    deals,
+  };
+}
+
+async function mockCatalog(page: Page, payload: unknown = catalogPayload()) {
+  await page.route('**/data/derived/jetso.json', (route) =>
     route.fulfill({
       status: 200,
       contentType: 'application/json',
-      body: JSON.stringify(rows),
+      body: JSON.stringify(payload),
     })
   );
 }
 
-test.describe('優惠情報 · 合併優惠庫', () => {
+test.describe('優惠情報 · 靜態優惠目錄', () => {
   test.beforeEach(async ({ page }) => {
-    await mockSupabase(page);
+    await mockCatalog(page);
     await page.goto('/');
     await expect(page.getByTestId('result-count')).toBeVisible({ timeout: 25_000 });
   });
 
-  test('載入即時優惠、自動隱藏過期、冇 console error、冇橫向溢出', async ({ page }, testInfo) => {
+  test('載入靜態優惠目錄、自動隱藏過期、冇 console error、冇橫向溢出', async ({ page }, testInfo) => {
     const errors = watchErrors(page);
     await openJetso(page, testInfo.project.name);
 
-    await expect(page.getByTestId('jetso-source')).toContainText('即時優惠庫');
+    await expect(page.getByTestId('jetso-source')).toContainText('優惠庫');
     await expect(page.getByTestId('jetso-total')).toHaveText(String(LIVE_COUNT));
     await expect(page.getByTestId('jetso-list').locator('li')).toHaveCount(LIVE_COUNT);
     await expect(page.getByTestId('jetso-count')).toContainText(String(LIVE_COUNT));
@@ -212,18 +225,17 @@ test.describe('優惠情報 · 合併優惠庫', () => {
     await expect(firstCard).toContainText('屈臣氏');
   });
 
-  test('連唔到 Supabase 就退返 Jetso Club RSS', async ({ page }, testInfo) => {
+  test('優惠目錄載入失敗會顯示錯誤同「再試」', async ({ page }, testInfo) => {
     const errors = watchErrors(page);
-    await page.unroute(/\/rest\/v1\/deals/);
-    await page.route(/\/rest\/v1\/deals/, (route) => route.abort('connectionrefused'));
+    await page.unroute('**/data/derived/jetso.json');
+    await page.route('**/data/derived/jetso.json', (route) => route.abort('connectionrefused'));
 
     await openJetso(page, testInfo.project.name);
 
-    await expect(page.getByTestId('jetso-fallback')).toBeVisible();
-    await expect(page.getByTestId('jetso-source')).toContainText('RSS 後備');
-    const cards = page.getByTestId('jetso-list').locator('li');
-    await expect(cards.first()).toBeVisible();
-    expect(await cards.count()).toBeGreaterThan(0);
+    await expect(page.getByTestId('jetso-error')).toBeVisible();
+    await expect(page.getByTestId('jetso-source')).toContainText('未載入');
+    await expect(page.getByTestId('jetso-total')).toHaveText('0');
+    await expect(page.getByRole('button', { name: '再試' })).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     await page.waitForTimeout(500);

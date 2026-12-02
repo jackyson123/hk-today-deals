@@ -14,7 +14,6 @@ import {
   type CatalogDeal,
   type CatalogSort,
 } from '@/lib/dealsCatalog';
-import type { JetsoItem } from '@/lib/types';
 import { useCatalogDeals } from '@/lib/useCatalogDeals';
 
 const PAGE_SIZE = 24;
@@ -116,8 +115,8 @@ function Skeleton() {
   );
 }
 
-export function JetsoPanel({ items }: { items: JetsoItem[] }) {
-  const { status, deals, expiredCount, updatedAt, error, reload } = useCatalogDeals(items);
+export function JetsoPanel() {
+  const { status, deals, expiredCount, updatedAt, error, reload } = useCatalogDeals();
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState<string | null>(null);
   const [merchant, setMerchant] = useState<string | null>(null);
@@ -160,7 +159,7 @@ export function JetsoPanel({ items }: { items: JetsoItem[] }) {
             </h2>
             <span
               className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[10.5px] font-medium ${
-                status === 'fallback'
+                status === 'error'
                   ? 'bg-amber-50 text-amber-700'
                   : 'bg-forest-50 text-forest-700'
               }`}
@@ -168,10 +167,10 @@ export function JetsoPanel({ items }: { items: JetsoItem[] }) {
             >
               <span
                 className={`h-1.5 w-1.5 rounded-full ${
-                  status === 'fallback' ? 'bg-amber-500' : status === 'loading' ? 'bg-muted' : 'bg-forest-500'
+                  status === 'error' ? 'bg-amber-500' : status === 'loading' ? 'bg-muted' : 'bg-forest-500'
                 }`}
               />
-              {status === 'fallback' ? 'RSS 後備' : status === 'loading' ? '連線中' : '即時優惠庫'}
+              {status === 'error' ? '未載入' : status === 'loading' ? '載入中' : '優惠庫'}
             </span>
           </div>
           <p className="mt-1 text-[12.5px] text-muted">
@@ -187,15 +186,13 @@ export function JetsoPanel({ items }: { items: JetsoItem[] }) {
         </div>
       </div>
 
-      {status === 'fallback' && (
+      {status === 'error' && (
         <div
-          data-testid="jetso-fallback"
+          data-testid="jetso-error"
           className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1.5 rounded-2xl border border-amber-200 bg-amber-50/80 px-3.5 py-2.5 text-[11.5px] leading-relaxed text-amber-800"
         >
           <InfoIcon className="h-3.5 w-3.5 shrink-0" />
-          <span>
-            即時優惠庫暫時連唔到（{error ?? '連線失敗'}），下面係 Jetso Club 最新著數。
-          </span>
+          <span>優惠目錄載入失敗（{error ?? '載入失敗'}），請再試一次。</span>
           <button
             type="button"
             onClick={reload}
@@ -375,7 +372,9 @@ export function JetsoPanel({ items }: { items: JetsoItem[] }) {
               </p>
               <p className="mt-1 text-[12.5px] text-muted">
                 {deals.length === 0
-                  ? '優惠庫每日 08:00、14:00、20:00 更新，轉頭再睇。'
+                  ? status === 'error'
+                    ? '優惠目錄暫時載入唔到，撳上面「再試」或重新載入網頁。'
+                    : '優惠庫每日 08:00、12:00、18:00 更新，轉頭再睇。'
                   : '試下另一個關鍵字，或者清除篩選睇全部優惠。'}
               </p>
               {hasFilters && (
@@ -412,7 +411,7 @@ export function JetsoPanel({ items }: { items: JetsoItem[] }) {
           )}
 
           <p className="mt-4 text-[11px] leading-relaxed text-muted">
-            優惠由 hk-deals 優惠資料庫（Jetso Club 等來源）自動匯入，每日 08:00 / 14:00 / 20:00 更新；名額、條款及有效期以商戶最新公告為準。
+            優惠由 Jetso Club 等來源每日 08:00 / 12:00 / 18:00 自動更新；名額、條款及有效期以商戶最新公告為準。
           </p>
         </>
       )}

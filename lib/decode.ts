@@ -1,4 +1,4 @@
-import type { Dataset, JetsoItem, PriceHistory, Product } from './types';
+import type { Dataset, PriceHistory, Product } from './types';
 
 /** 前端收到嘅精簡格式（見 scripts/build-derived.js） */
 interface CompactProductPayload {
@@ -80,8 +80,4 @@ export function decodeHistory(raw: CompactHistoryPayload): PriceHistory {
   }
 
   return { dates: raw.dates || [], prev, series };
-}
-
-export function decodeJetso(raw: { items?: JetsoItem[] }): JetsoItem[] {
-  return raw.items || [];
 }

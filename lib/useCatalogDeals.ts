@@ -1,15 +1,9 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
-import {
-  buildCatalog,
-  catalogFromJetso,
-  fetchRawDeals,
-  type CatalogDeal,
-} from '@/lib/dealsCatalog';
-import type { JetsoItem } from '@/lib/types';
+import { useCallback, useEffect, useState } from 'react';
+import { hkToday, refreshCatalog, type CatalogDeal } from '@/lib/dealsCatalog';
 
-export type CatalogStatus = 'loading' | 'live' | 'fallback' | 'empty';
+export type CatalogStatus = 'loading' | 'live' | 'empty' | 'error';
 
 export interface CatalogState {
   status: CatalogStatus;
@@ -27,6 +21,16 @@ const INITIAL: CatalogState = {
   error: null,
 };
 
+/** build 時產生嘅靜態優惠目錄（同網站一齊部署，冇 API 延遲） */
+const CATALOG_URL = '/data/derived/jetso.json';
+
+interface CatalogPayload {
+  date?: string;
+  updatedAt?: string;
+  expiredHidden?: number;
+  deals?: CatalogDeal[];
+}
+
 /** 喺同一次瀏覽 session 入面記住個結果，切換分頁唔會成日重新拉 */
 const CACHE_MS = 5 * 60 * 1000;
 let cache: { at: number; state: CatalogState } | null = null;
@@ -38,14 +42,12 @@ function friendlyError(message: string): string {
   return message;
 }
 
-/** 拉 hk-deals 嘅 Supabase 優惠庫；連唔到就退返 Jetso Club RSS */
-export function useCatalogDeals(items: JetsoItem[]) {
+/** 讀 build 時產生嘅靜態優惠目錄 */
+export function useCatalogDeals() {
   const [state, setState] = useState<CatalogState>(() =>
     cache && Date.now() - cache.at < CACHE_MS ? cache.state : INITIAL
   );
   const [attempt, setAttempt] = useState(0);
-  const itemsRef = useRef(items);
-  itemsRef.current = items;
 
   const reload = useCallback(() => {
     cache = null;
@@ -65,40 +67,28 @@ export function useCatalogDeals(items: JetsoItem[]) {
 
     async function load() {
       try {
-        const raw = await fetchRawDeals(controller.signal);
+        const res = await fetch(CATALOG_URL, { signal: controller.signal, cache: 'no-store' });
+        if (!res.ok) throw new Error(`優惠目錄回應 ${res.status}`);
+        const payload = (await res.json()) as CatalogPayload;
         if (!alive) return;
 
-        if (raw.length === 0) throw new Error('優惠庫暫時冇資料');
-
-        const { deals, expiredCount, updatedAt } = buildCatalog(raw);
+        const rows = Array.isArray(payload.deals) ? payload.deals : [];
+        // 目錄係 build 時整好，用今日重新計尚餘日數，順手剔走啱啱過期嘅
+        const { deals, expiredCount } = refreshCatalog(rows, hkToday());
+        const hidden = typeof payload.expiredHidden === 'number' ? payload.expiredHidden : 0;
         const next: CatalogState = {
           status: deals.length > 0 ? 'live' : 'empty',
           deals,
-          expiredCount,
-          updatedAt,
+          expiredCount: expiredCount + hidden,
+          updatedAt: payload.updatedAt ?? '',
           error: null,
         };
         cache = { at: Date.now(), state: next };
         setState(next);
       } catch (error) {
         if (!alive) return;
-        const message = error instanceof Error ? error.message : '連線失敗';
-        const reason = friendlyError(message);
-        const fallbackItems = itemsRef.current;
-        if (fallbackItems.length > 0) {
-          const deals = catalogFromJetso(fallbackItems);
-          const next: CatalogState = {
-            status: 'fallback',
-            deals,
-            expiredCount: 0,
-            updatedAt: '',
-            error: reason,
-          };
-          cache = { at: Date.now(), state: next };
-          setState(next);
-        } else {
-          setState({ status: 'empty', deals: [], expiredCount: 0, updatedAt: '', error: reason });
-        }
+        const message = error instanceof Error ? error.message : '載入失敗';
+        setState({ status: 'error', deals: [], expiredCount: 0, updatedAt: '', error: friendlyError(message) });
       } finally {
         clearTimeout(timer);
       }

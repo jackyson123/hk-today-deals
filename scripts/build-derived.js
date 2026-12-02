@@ -5,12 +5,19 @@
  * 呢度只係將同一份資料壓縮成較細嘅 payload：
  *   public/data/derived/products.json  — 今日貨品 + 每間超市價格 + 優惠
  *   public/data/derived/history.json   — 各貨品近 7 日最低價 + 昨日各超市價格
+ *   public/data/derived/jetso.json     — 累積優惠目錄（已拆商戶／到期日／重點）
  *
  * 每次 build 前自動執行（npm run build 之前嘅 prebuild）。
  */
 
 const fs = require('fs');
 const path = require('path');
+const {
+  hkToday,
+  buildCatalog,
+  catalogFromJetso,
+  expiryLabel,
+} = require('../lib/dealsCore');
 
 const DATA_DIR = path.join(__dirname, '..', 'public', 'data');
 const OUT_DIR = path.join(DATA_DIR, 'derived');
@@ -30,6 +37,38 @@ const STORE_ORDER = [
 
 function readJson(p) {
   return JSON.parse(fs.readFileSync(p, 'utf8'));
+}
+
+/**
+ * 由累積優惠（history.dealsHistory）砌出前端用嘅靜態優惠目錄。
+ * 拆商戶、到期日、優惠重點全部用 lib/dealsCore.js，同前端一模一樣。
+ */
+function buildJetsoPayload({ dealsHistory, jetso, todayDate, updatedAt }, today = hkToday()) {
+  const rows = Array.isArray(dealsHistory) ? dealsHistory : [];
+  let catalog;
+  if (rows.length > 0) {
+    catalog = buildCatalog(rows, today);
+  } else {
+    // 未有累積資料（例如第一次跑）就用今日 RSS 項目頂住
+    const fallback = catalogFromJetso(
+      (jetso || []).map((j) => ({
+        title: j.title || '',
+        link: j.link || '',
+        pubDate: j.pubDate || '',
+        content: j.content || '',
+      })),
+      today
+    );
+    const expiredCount = (jetso || []).length - fallback.length;
+    catalog = { deals: fallback, expiredCount, updatedAt: '' };
+  }
+
+  return {
+    date: todayDate,
+    updatedAt: catalog.updatedAt || updatedAt || '',
+    expiredHidden: catalog.expiredCount,
+    deals: catalog.deals.map((deal) => ({ ...deal, expiryLabel: expiryLabel(deal) })),
+  };
 }
 
 function toCents(value) {
@@ -190,15 +229,15 @@ function main() {
     items,
   };
 
-  const jetsoPayload = {
-    date: todayDate,
-    items: (today.jetso || []).map((j) => ({
-      title: j.title || '',
-      link: j.link || '',
-      pubDate: j.pubDate || '',
-      content: j.content || '',
-    })),
-  };
+  const jetsoPayload = buildJetsoPayload(
+    {
+      dealsHistory: history.dealsHistory,
+      jetso: today.jetso,
+      todayDate,
+      updatedAt: history.updatedAt || today.updatedAt || '',
+    },
+    hkToday()
+  );
 
   const historyPayload = {
     dates: orderedDays.map((d) => d.date),
@@ -220,10 +259,14 @@ function main() {
 
   const kb = (n) => `${(n / 1024).toFixed(0)} KB`;
   console.log(
-    `derived: ${items.length} 件貨品 · ${stores.length} 間超市 · ${categories.length} 個分類 · ${jetsoPayload.items.length} 則優惠`
+    `derived: ${items.length} 件貨品 · ${stores.length} 間超市 · ${categories.length} 個分類 · ${jetsoPayload.deals.length} 則優惠`
   );
   console.log(`  products.json ${kb(productsOut.size)} · history.json ${kb(historyOut.size)} · jetso.json ${kb(jetsoOut.size)}`);
   console.log(`  今日：${todayDate}（${today.updatedAtHKT || today.updatedAt || ''}）`);
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { buildJetsoPayload };

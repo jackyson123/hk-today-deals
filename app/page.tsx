@@ -17,7 +17,7 @@ import { useBasket } from '@/lib/useBasket';
 import { useDealsData } from '@/lib/useDealsData';
 
 export default function Page() {
-  const { dataset, history, jetso, loading, error, productMap, searchIndex, reload } = useDealsData();
+  const { dataset, history, loading, error, productMap, searchIndex, reload } = useDealsData();
   const { entries, count, add, setQty, remove, clear, replace } = useBasket();
   const [tab, setTab] = useState<TabKey>('compare');
   const [basketOpen, setBasketOpen] = useState(false);
@@ -159,7 +159,7 @@ export default function Page() {
             )}
             {tab === 'spread' && <SpreadBoard products={dataset.products} />}
             {tab === 'drops' && <DropBoard products={dataset.products} history={history} />}
-            {tab === 'jetso' && <JetsoPanel items={jetso} />}
+            {tab === 'jetso' && <JetsoPanel />}
           </div>
         )}
 
@@ -171,7 +171,7 @@ export default function Page() {
             {loading && <span className="text-forest-600">更新中…</span>}
           </div>
           <p className="mt-2 max-w-[720px]">
-            資料來源：消費者委員會「格價資訊通」、Jetso Club RSS 及 hk-deals 優惠資料庫（每日 3 次匯入）。
+            資料來源：消費者委員會「格價資訊通」及 Jetso Club RSS（每日 3 次更新）。
             價格為各超市單件價，優惠、貨品供應及實際收費以店舖為準；本網站非官方網站，只供參考。
           </p>
           <p className="mt-1">每日 08:00 / 12:00 / 18:00（香港時間）自動更新 · 保留 7 日價格走勢</p>

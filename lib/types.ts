@@ -37,10 +37,3 @@ export interface PriceHistory {
   prev: Record<string, StorePrice[]>;
   series: Record<string, DayPoint[]>;
 }
-
-export interface JetsoItem {
-  title: string;
-  link: string;
-  pubDate: string;
-  content: string;
-}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { decodeDataset, decodeHistory, decodeJetso } from '@/lib/decode';
+import { decodeDataset, decodeHistory } from '@/lib/decode';
 
 describe('decodeDataset', () => {
   it('將精簡陣列還原成貨品', () => {
@@ -62,12 +62,5 @@ describe('decodeHistory', () => {
       { dayIndex: 0, cents: 500, store: 'WELLCOME' },
       { dayIndex: 1, cents: 550, store: 'PARKNSHOP' },
     ]);
-  });
-});
-
-describe('decodeJetso', () => {
-  it('原樣回傳優惠清單', () => {
-    const items = decodeJetso({ items: [{ title: 'a', link: 'b', pubDate: 'c', content: 'd' }] });
-    expect(items).toHaveLength(1);
   });
 });
