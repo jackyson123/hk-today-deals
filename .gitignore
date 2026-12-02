@@ -3,3 +3,9 @@ node_modules
 .DS_Store
 *.log
 .env*.local
+
+public/data/derived/
+.test-derived-size
+tsconfig.tsbuildinfo
+/test-results/
+/playwright-report/
