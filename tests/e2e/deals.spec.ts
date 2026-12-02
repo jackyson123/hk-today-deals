@@ -118,6 +118,7 @@ test.describe('香港今日著數 · 升級版', () => {
   });
 
   test('示範購物籃：自動分店並顯示慳錢金額', async ({ page }) => {
+    const errors = watchErrors(page);
     await gotoHome(page);
     await page.getByTestId('demo-basket').click();
 
@@ -136,9 +137,11 @@ test.describe('香港今日著數 · 升級版', () => {
     const totalBefore = await page.getByTestId('basket-split-total').innerText();
     await page.getByRole('button', { name: /增加 / }).first().click();
     await expect(page.getByTestId('basket-split-total')).not.toHaveText(totalBefore);
+    expect(errors, `console errors: ${errors.join(' | ')}`).toEqual([]);
   });
 
   test('差價榜、跌價、優惠情報都有內容', async ({ page }, testInfo) => {
+    const errors = watchErrors(page);
     await gotoHome(page);
 
     await openTab(page, testInfo.project.name, 'spread');
@@ -159,6 +162,8 @@ test.describe('香港今日著數 · 升級版', () => {
 
     await openTab(page, testInfo.project.name, 'compare');
     await expect(page.getByTestId('result-count')).toBeVisible();
+
+    expect(errors, `console errors: ${errors.join(' | ')}`).toEqual([]);
   });
 
   test('購物清單會保存喺 localStorage', async ({ page }) => {
