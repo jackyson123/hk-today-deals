@@ -328,7 +328,7 @@ export function JetsoPanel({ items }: { items: JetsoItem[] }) {
             {expiredCount > 0 && status === 'live' && (
               <>
                 <span className="hidden h-1 w-1 rounded-full bg-line sm:block" />
-                <span data-testid="jetso-expired" className="hidden sm:inline">
+                <span data-testid="jetso-expired" className="text-[11.5px]">
                   已自動隱藏 {expiredCount} 個過期
                 </span>
               </>
