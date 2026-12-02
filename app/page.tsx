@@ -167,11 +167,12 @@ export default function Page() {
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span className="font-semibold text-ink/80">香港今日著數</span>
             <span className="hidden h-1 w-1 rounded-full bg-line sm:block" />
-            <span>超市格價 · 智能購物籃 · 每日更新</span>
+            <span>超市格價 · 智能購物籃 · 全港優惠 · 每日更新</span>
             {loading && <span className="text-forest-600">更新中…</span>}
           </div>
           <p className="mt-2 max-w-[720px]">
-            資料來源：消費者委員會「格價資訊通」及 Jetso Club RSS。價格為各超市單件價，優惠、貨品供應及實際收費以店舖為準；本網站非官方網站，只供參考。
+            資料來源：消費者委員會「格價資訊通」、Jetso Club RSS 及 hk-deals 優惠資料庫（每日 3 次匯入）。
+            價格為各超市單件價，優惠、貨品供應及實際收費以店舖為準；本網站非官方網站，只供參考。
           </p>
           <p className="mt-1">每日 08:00 / 12:00 / 18:00（香港時間）自動更新 · 保留 7 日價格走勢</p>
         </footer>
