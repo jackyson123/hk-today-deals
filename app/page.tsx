@@ -115,6 +115,16 @@ export default function Page() {
 
         <div id="compare-anchor" />
 
+        {dataset && (
+          <p className="mt-2.5 flex items-center gap-1.5 text-[10.5px] text-muted sm:hidden">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-forest-500" />
+            {dateLabel}
+            {updatedTime ? ` · ${updatedTime} 更新` : ''}
+            <span className="text-line">|</span>
+            {dataset.products.length.toLocaleString('en-HK')} 件貨品 · {dataset.stores.length} 間超市
+          </p>
+        )}
+
         {error && !dataset ? (
           <div className="mt-6 rounded-2xl border border-line bg-white px-6 py-12 text-center shadow-card">
             <p className="text-[15px] font-semibold text-ink">資料暫時載入唔到</p>

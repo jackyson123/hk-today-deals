@@ -81,8 +81,8 @@ export function HeroSavings({
                 根據各超市最低價，自動分配最佳購買組合
               </p>
 
-              <div className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-0.5 md:mt-3 md:gap-x-2.5">
-                <span className="text-[11px] text-white/60 md:text-[12px]">預計慳錢</span>
+              <div className="mt-2 flex flex-col gap-y-0.5 md:mt-3 md:flex-row md:flex-wrap md:items-baseline md:gap-x-2.5">
+                <span className="text-[10.5px] text-white/60 md:text-[12px]">預計慳錢</span>
                 <span
                   data-testid="savings-amount"
                   className="tabular text-[27px] font-bold leading-none tracking-tight md:text-[38px]"
