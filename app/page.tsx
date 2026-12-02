@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BasketDrawer } from '@/components/BasketDrawer';
 import { CompareView } from '@/components/CompareView';
 import { DropBoard } from '@/components/DropBoard';
@@ -34,6 +34,13 @@ export default function Page() {
     for (const entry of entries) map.set(entry.code, entry.qty);
     return map;
   }, [entries]);
+
+  // 貨品可能因為資料更新而下架，清走購物籃入面唔再存在嘅代碼
+  useEffect(() => {
+    if (!dataset) return;
+    const stale = entries.filter((entry) => !productMap.has(entry.code));
+    if (stale.length > 0) stale.forEach((entry) => remove(entry.code));
+  }, [dataset, productMap, entries, remove]);
 
   const notify = useCallback((message: string) => {
     setToast({ id: Date.now(), message });
