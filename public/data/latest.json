@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-05T18:38:25.563Z",
-  "updatedAtHKT": "6/12/2026 上午2:38:27",
+  "updatedAt": "2026-12-06T06:48:38.639Z",
+  "updatedAtHKT": "6/12/2026 下午2:48:40",
   "priceWatchCount": 2759,
   "jetsoCount": 25,
   "priceWatch": [
@@ -8914,7 +8914,7 @@
         },
         {
           "store": "AEON",
-          "price": "19.50"
+          "price": "15.90"
         }
       ],
       "offers": [
@@ -8986,7 +8986,7 @@
         },
         {
           "store": "AEON",
-          "price": "18.50"
+          "price": "15.90"
         }
       ],
       "offers": [
@@ -9058,7 +9058,7 @@
         },
         {
           "store": "AEON",
-          "price": "18.50"
+          "price": "15.90"
         }
       ],
       "offers": [
@@ -9197,6 +9197,10 @@
         {
           "store": "WATSONS",
           "text": "買4件只需$88"
+        },
+        {
+          "store": "AEON",
+          "text": "買2件$47.90"
         }
       ]
     },
@@ -9227,7 +9231,12 @@
           "price": "29.90"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "買2件$47.90"
+        }
+      ]
     },
     {
       "code": "P000000423",
@@ -9259,7 +9268,7 @@
         },
         {
           "store": "PARKNSHOP",
-          "text": "買2件慳$8.00"
+          "text": "Buy 2 to save $8.00"
         },
         {
           "store": "JASONS",
@@ -9293,7 +9302,7 @@
       "offers": [
         {
           "store": "PARKNSHOP",
-          "text": "買3件慳$26.00"
+          "text": "Buy 3 to save $26.00"
         }
       ]
     },
@@ -9327,7 +9336,7 @@
       "offers": [
         {
           "store": "PARKNSHOP",
-          "text": "買3件慳$19.00"
+          "text": "Buy 3 to save $19.00"
         },
         {
           "store": "WATSONS",
@@ -9365,7 +9374,7 @@
       "offers": [
         {
           "store": "PARKNSHOP",
-          "text": "買3件慳$19.00"
+          "text": "Buy 3 to save $19.00"
         },
         {
           "store": "WATSONS",
@@ -9387,7 +9396,7 @@
       "offers": [
         {
           "store": "PARKNSHOP",
-          "text": "買2件慳$2.00"
+          "text": "Buy 2 to save $2.00"
         }
       ]
     },
@@ -9421,7 +9430,7 @@
       "offers": [
         {
           "store": "PARKNSHOP",
-          "text": "買3件慳$19.00"
+          "text": "Buy 3 to save $19.00"
         },
         {
           "store": "WATSONS",
@@ -9443,7 +9452,7 @@
       "offers": [
         {
           "store": "PARKNSHOP",
-          "text": "買2件慳$2.00"
+          "text": "Buy 2 to save $2.00"
         }
       ]
     },
@@ -10491,7 +10500,7 @@
         },
         {
           "store": "WATSONS",
-          "price": "138.00"
+          "price": "129.00"
         },
         {
           "store": "MANNINGS",
@@ -17416,7 +17425,7 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "99.80"
+          "price": "98.80"
         },
         {
           "store": "PARKNSHOP",
@@ -25013,12 +25022,7 @@
           "price": "49.00"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005478",
@@ -25388,12 +25392,7 @@
           "price": "39.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005449",
@@ -25504,12 +25503,7 @@
           "price": "29.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005472",
@@ -25535,12 +25529,7 @@
           "price": "36.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005500",
@@ -25553,12 +25542,7 @@
           "price": "49.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005502",
@@ -25571,12 +25555,7 @@
           "price": "32.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000004663",
@@ -38172,6 +38151,10 @@
         {
           "store": "WELLCOME",
           "text": "買2件$48.00"
+        },
+        {
+          "store": "AEON",
+          "text": "買2件$47.90"
         }
       ]
     },
@@ -38206,6 +38189,10 @@
         {
           "store": "JASONS",
           "text": "買2件$48.00"
+        },
+        {
+          "store": "AEON",
+          "text": "買2件$47.90"
         }
       ]
     },
@@ -39190,6 +39177,10 @@
         {
           "store": "WATSONS",
           "text": "買2件只需$34"
+        },
+        {
+          "store": "AEON",
+          "text": "買3件$43.90"
         }
       ]
     },
@@ -39460,6 +39451,10 @@
         {
           "store": "JASONS",
           "text": "買3件$33.00"
+        },
+        {
+          "store": "AEON",
+          "text": "買2件$25.90"
         }
       ]
     },
@@ -43314,7 +43309,7 @@
         },
         {
           "store": "PARKNSHOP",
-          "text": "買2件慳$134.00"
+          "text": "Buy 2 to save $134.00"
         },
         {
           "store": "JASONS",
@@ -43360,7 +43355,7 @@
         },
         {
           "store": "PARKNSHOP",
-          "text": "買2件慳$116.00"
+          "text": "Buy 2 to save $116.00"
         },
         {
           "store": "JASONS",
@@ -43406,7 +43401,7 @@
         },
         {
           "store": "PARKNSHOP",
-          "text": "買2件慳$94.00"
+          "text": "Buy 2 to save $94.00"
         },
         {
           "store": "JASONS",
@@ -46800,6 +46795,10 @@
           "price": "49.90"
         },
         {
+          "store": "MANNINGS",
+          "price": "49.90"
+        },
+        {
           "store": "AEON",
           "price": "39.90"
         },
@@ -46812,6 +46811,10 @@
         {
           "store": "WATSONS",
           "text": "第二件50%折扣"
+        },
+        {
+          "store": "MANNINGS",
+          "text": "第2件半價"
         }
       ]
     },
@@ -47720,6 +47723,10 @@
         {
           "store": "WATSONS",
           "price": "28.90"
+        },
+        {
+          "store": "MANNINGS",
+          "price": "14.50"
         },
         {
           "store": "SASA",
@@ -49187,7 +49194,7 @@
         },
         {
           "store": "SASA",
-          "text": "2件9折"
+          "text": "2件9折 50 Megumi 精選產品"
         }
       ]
     },
@@ -53024,11 +53031,11 @@
       "prices": [
         {
           "store": "PARKNSHOP",
-          "price": "149.00"
+          "price": "277.90"
         },
         {
           "store": "WATSONS",
-          "price": "149.00"
+          "price": "277.90"
         }
       ],
       "offers": []
@@ -53081,12 +53088,7 @@
           "price": "36.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WATSONS",
-          "text": "3件$108"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000003576",
@@ -53444,14 +53446,6 @@
         }
       ],
       "offers": [
-        {
-          "store": "WATSONS",
-          "text": "買1送1"
-        },
-        {
-          "store": "MANNINGS",
-          "text": "買1件送1件"
-        },
         {
           "store": "SASA",
           "text": "買1送1 (請輸入2件) (送價低者) Neutrogena 深層保濕面膜 15片裝"
@@ -54457,11 +54451,11 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "1325.00"
+          "price": "1278.00"
         },
         {
           "store": "JASONS",
-          "price": "1325.00"
+          "price": "1278.00"
         },
         {
           "store": "WATSONS",
@@ -55130,7 +55124,7 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "59.50"
+          "price": "58.00"
         },
         {
           "store": "PARKNSHOP",
@@ -55342,7 +55336,7 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "61.00"
+          "price": "59.00"
         },
         {
           "store": "PARKNSHOP",
@@ -55350,7 +55344,7 @@
         },
         {
           "store": "JASONS",
-          "price": "61.00"
+          "price": "59.00"
         },
         {
           "store": "WATSONS",
@@ -56486,7 +56480,7 @@
       "offers": [
         {
           "store": "WATSONS",
-          "text": "買1送1"
+          "text": "第2件半價"
         }
       ]
     },
@@ -62972,7 +62966,7 @@
       "prices": [
         {
           "store": "PARKNSHOP",
-          "price": "32.00"
+          "price": "35.00"
         }
       ],
       "offers": [
@@ -63084,7 +63078,7 @@
         },
         {
           "store": "PARKNSHOP",
-          "price": "35.50"
+          "price": "38.90"
         },
         {
           "store": "JASONS",
@@ -65467,8 +65461,16 @@
       ],
       "offers": [
         {
+          "store": "WELLCOME",
+          "text": "買2件$85.00"
+        },
+        {
           "store": "PARKNSHOP",
           "text": "買2件慳$21.80"
+        },
+        {
+          "store": "JASONS",
+          "text": "買2件$85.00"
         }
       ]
     },
@@ -67352,6 +67354,66 @@
   ],
   "jetso": [
     {
+      "title": "萬寧：回收藥物計劃（至24/12）",
+      "link": "http://www.jetsoclub.com/2026/12/2412.html",
+      "pubDate": "2026-12-06T05:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "爭鮮壽司：換購「關於我轉生變成史萊姆這檔事」聯乘商品（7/12-11/1） ",
+      "link": "http://www.jetsoclub.com/2026/12/712-111.html",
+      "pubDate": "2026-12-06T04:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "OK便利店：抵食套裝（至30/12）",
+      "link": "http://www.jetsoclub.com/2026/12/ok3012.html",
+      "pubDate": "2026-12-06T03:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "Châteraisé：指定冷藏甜點 任選5件 $60（至31/12）",
+      "link": "http://www.jetsoclub.com/2026/12/chateraise-5-603112.html",
+      "pubDate": "2026-12-06T02:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "7-Eleven：全新一期 yuu印花獎賞（至26/1）",
+      "link": "http://www.jetsoclub.com/2026/12/7-eleven-yuu261.html",
+      "pubDate": "2026-12-06T01:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "滙豐信用卡：「百老滙」簽賬 賺取高達額外$900「獎賞錢」/ 指定貨品 低至5折（至28/2）",
+      "link": "http://www.jetsoclub.com/2026/12/900-5282.html",
+      "pubDate": "2026-12-06T01:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "聖安娜：新產品 蒜蓉忌廉芝士包 / 口袋三文治 - 聖桃園士多啤梨果醬併花生醬",
+      "link": "http://www.jetsoclub.com/2026/12/blog-post_06.html",
+      "pubDate": "2026-12-06T00:48:13.519Z",
+      "content": ""
+    },
+    {
+      "title": "樓上 / 余仁生 / 位元堂：最新優惠（6/12）",
+      "link": "http://www.jetsoclub.com/2026/12/612_0497491516.html",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "百佳超級市場最新優惠（6/12）",
+      "link": "http://www.jetsoclub.com/2026/12/612_0952565211.html",
+      "pubDate": "2026-12-05T23:32:57.323Z",
+      "content": ""
+    },
+    {
+      "title": "萬寧：今日出位價（6/12）",
+      "link": "http://www.jetsoclub.com/2026/12/612_0634665921.html",
+      "pubDate": "2026-12-05T23:21:41.502Z",
+      "content": ""
+    },
+    {
       "title": "Uniqlo：本週優惠（至10/12）",
       "link": "http://www.jetsoclub.com/2026/12/uniqlo1012.html",
       "pubDate": "2026-12-05T06:30:00.000Z",
@@ -67439,66 +67501,6 @@
       "title": "萬寧：今日出位價（5/12）",
       "link": "http://www.jetsoclub.com/2026/12/512.html",
       "pubDate": "2026-12-04T23:37:13.354Z",
-      "content": ""
-    },
-    {
-      "title": "優品360：最新優惠（至24/12）",
-      "link": "http://www.jetsoclub.com/2026/12/3602412.html",
-      "pubDate": "2026-12-04T08:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "惠康：冬至大折日 門市全店88折（5/12）",
-      "link": "http://www.jetsoclub.com/2026/12/88512_01804460513.html",
-      "pubDate": "2026-12-04T07:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "AEON：聖誕驚喜 限時賞（至16/12）",
-      "link": "http://www.jetsoclub.com/2026/12/aeon-1612.html",
-      "pubDate": "2026-12-04T07:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "萬寧：全場無門檻 88折（5/12）",
-      "link": "http://www.jetsoclub.com/2026/12/88512_01361770126.html",
-      "pubDate": "2026-12-04T06:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "稻香：冬至盆菜",
-      "link": "http://www.jetsoclub.com/2026/12/blog-post_818.html",
-      "pubDate": "2026-12-04T06:20:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "青山醫院：65周年開放日（5/12）",
-      "link": "http://www.jetsoclub.com/2026/12/65512.html",
-      "pubDate": "2026-12-04T06:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "屈臣氏：無門檻88折（5/12）",
-      "link": "http://www.jetsoclub.com/2026/12/88512.html",
-      "pubDate": "2026-12-04T05:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "大家樂：冬至盆菜 早鳥優惠 + 5大額外賞（至16/12）",
-      "link": "http://www.jetsoclub.com/2026/12/51612.html",
-      "pubDate": "2026-12-04T05:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "7-Eleven：5天限定（至8/12）",
-      "link": "http://www.jetsoclub.com/2026/12/7-eleven5812.html",
-      "pubDate": "2026-12-04T04:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "KFC：冬日期間限定 全新「好肯夠薑系列」",
-      "link": "http://www.jetsoclub.com/2026/12/kfc.html",
-      "pubDate": "2026-12-04T03:45:00.000Z",
       "content": ""
     }
   ]
