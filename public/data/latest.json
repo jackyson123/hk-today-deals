@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T04:26:25.617Z",
-  "updatedAtHKT": "20/12/2026 下午12:26:27",
+  "updatedAt": "2026-12-20T09:48:23.318Z",
+  "updatedAtHKT": "20/12/2026 下午5:48:25",
   "priceWatchCount": 2765,
   "jetsoCount": 25,
   "priceWatch": [
@@ -3721,10 +3721,6 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "27.50"
-        },
-        {
-          "store": "PARKNSHOP",
           "price": "27.50"
         },
         {
@@ -17735,7 +17731,7 @@
         },
         {
           "store": "PARKNSHOP",
-          "price": "92.90"
+          "price": "89.90"
         },
         {
           "store": "JASONS",
@@ -51774,7 +51770,12 @@
           "price": "32.90"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "買3件$46.00"
+        }
+      ]
     },
     {
       "code": "P000002440",
@@ -56404,7 +56405,7 @@
         },
         {
           "store": "WATSONS",
-          "price": "158.00"
+          "price": "168.00"
         },
         {
           "store": "MANNINGS",
@@ -67639,6 +67640,24 @@
   ],
   "jetso": [
     {
+      "title": "聖安娜：賀年禮品 早買優惠 低至7折（至22/1）",
+      "link": "http://www.jetsoclub.com/2026/12/7221.html",
+      "pubDate": "2026-12-20T06:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "龍豐：每週精選推廣（21-27/12）",
+      "link": "http://www.jetsoclub.com/2026/12/21-2712.html",
+      "pubDate": "2026-12-20T05:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "大快活：新口味 香草黑椒雞胸紅米飯",
+      "link": "http://www.jetsoclub.com/2026/12/blog-post_20.html",
+      "pubDate": "2026-12-20T03:30:00.000Z",
+      "content": ""
+    },
+    {
       "title": "OK 便利店：1+1抵到配（至30/12）",
       "link": "http://www.jetsoclub.com/2026/12/ok-113012.html",
       "pubDate": "2026-12-20T02:30:00.000Z",
@@ -67768,24 +67787,6 @@
       "title": "大快活：窩心優惠加碼 憑「快活關愛長者咭」惠顧 即減$6（19-27/12）",
       "link": "http://www.jetsoclub.com/2026/12/619-2712.html",
       "pubDate": "2026-12-18T05:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "深水埗區防災應急活動日2026（19/12）",
-      "link": "http://www.jetsoclub.com/2026/12/20261912.html",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "AEON：週末限時放題（19/12）",
-      "link": "http://www.jetsoclub.com/2026/12/aeon1912.html",
-      "pubDate": "2026-12-18T04:55:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "美心西餅 / 東海堂：指定賀年禮券優惠（至20/12）",
-      "link": "http://www.jetsoclub.com/2026/12/2012.html",
-      "pubDate": "2026-12-18T04:45:00.000Z",
       "content": ""
     }
   ]
