@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-25T17:04:35.665Z",
-  "updatedAtHKT": "26/12/2026 上午1:04:36",
-  "priceWatchCount": 2770,
+  "updatedAt": "2026-12-26T05:18:26.158Z",
+  "updatedAtHKT": "26/12/2026 下午1:18:27",
+  "priceWatchCount": 2768,
   "jetsoCount": 25,
   "priceWatch": [
     {
@@ -10407,6 +10407,10 @@
         },
         {
           "store": "WATSONS",
+          "price": "115.50"
+        },
+        {
+          "store": "MANNINGS",
           "price": "115.50"
         },
         {
@@ -22310,19 +22314,6 @@
       ]
     },
     {
-      "code": "P000003637",
-      "brand": "Waitrose",
-      "name": "沙甸魚 120克",
-      "category": "米 / 食油 / 罐頭 / 蔬果 / 肉類",
-      "prices": [
-        {
-          "store": "PARKNSHOP",
-          "price": "32.00"
-        }
-      ],
-      "offers": []
-    },
-    {
       "code": "P000000674",
       "brand": "鷹金錢",
       "name": "金獎豆豉鯪魚 184克",
@@ -25082,7 +25073,7 @@
       "offers": [
         {
           "store": "AEON",
-          "text": "買2件$90.00 / 9.00折"
+          "text": "買2件$90.00"
         }
       ]
     },
@@ -25439,12 +25430,7 @@
           "price": "39.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005449",
@@ -25576,12 +25562,7 @@
           "price": "29.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005472",
@@ -25607,12 +25588,7 @@
           "price": "36.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005500",
@@ -25625,12 +25601,7 @@
           "price": "49.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000005502",
@@ -25643,12 +25614,7 @@
           "price": "32.90"
         }
       ],
-      "offers": [
-        {
-          "store": "AEON",
-          "text": "9.00折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000004663",
@@ -28072,24 +28038,6 @@
       "code": "P000004135",
       "brand": "佳之選",
       "name": "山西刀削麵 340克",
-      "category": "粉麵 / 煮食用料 / 冷凍加工食品",
-      "prices": [
-        {
-          "store": "PARKNSHOP",
-          "price": "7.00"
-        }
-      ],
-      "offers": [
-        {
-          "store": "PARKNSHOP",
-          "text": "買3件慳$6.50"
-        }
-      ]
-    },
-    {
-      "code": "P000004153",
-      "brand": "佳之選",
-      "name": "四川擔擔麵 340克",
       "category": "粉麵 / 煮食用料 / 冷凍加工食品",
       "prices": [
         {
@@ -66830,6 +66778,48 @@
   ],
   "jetso": [
     {
+      "title": "聖安娜：日日至抵價（至6/1）",
+      "link": "http://www.jetsoclub.com/2026/12/61.html",
+      "pubDate": "2026-12-26T03:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "JHC 真好城：全場商品 買4送1",
+      "link": "http://www.jetsoclub.com/2026/12/jhc-41.html",
+      "pubDate": "2026-12-26T02:29:20.618Z",
+      "content": ""
+    },
+    {
+      "title": "MOS Burger ：限時 X'mas Set 優惠（至31/12）",
+      "link": "http://www.jetsoclub.com/2026/12/mos-burger-xmas-set-3112.html",
+      "pubDate": "2026-12-26T01:58:40.829Z",
+      "content": ""
+    },
+    {
+      "title": "鈣思寶：超市限時優惠券（至31/3）",
+      "link": "http://www.jetsoclub.com/2026/12/313.html",
+      "pubDate": "2026-12-26T01:51:57.054Z",
+      "content": ""
+    },
+    {
+      "title": "惠康超級市場最新優惠（26/12）",
+      "link": "http://www.jetsoclub.com/2026/12/2612_01638675083.html",
+      "pubDate": "2026-12-26T01:02:08.007Z",
+      "content": ""
+    },
+    {
+      "title": "百佳超級市場最新優惠（26/12）",
+      "link": "http://www.jetsoclub.com/2026/12/2612_01830286007.html",
+      "pubDate": "2026-12-26T00:45:01.023Z",
+      "content": ""
+    },
+    {
+      "title": "萬寧：最新優惠（26/12）",
+      "link": "http://www.jetsoclub.com/2026/12/2612_06549812.html",
+      "pubDate": "2026-12-26T00:37:55.383Z",
+      "content": ""
+    },
+    {
       "title": "優品360：Happy 2027 New Year（至7/1）",
       "link": "http://www.jetsoclub.com/2026/12/360happy-2027-new-year71.html",
       "pubDate": "2026-12-25T07:00:00.000Z",
@@ -66935,48 +66925,6 @@
       "title": "7-Eleven：本週優惠（至29/12） ",
       "link": "http://www.jetsoclub.com/2026/12/7-eleven2912.html",
       "pubDate": "2026-12-24T05:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "大家樂：火鍋牛豚大折扣（至27/12）/ 爆抵鐵板餐（至28/12）",
-      "link": "http://www.jetsoclub.com/2026/12/2712-2812.html",
-      "pubDate": "2026-12-24T03:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "759 阿信屋：限時優惠（至27/12）",
-      "link": "http://www.jetsoclub.com/2026/12/759-2712.html",
-      "pubDate": "2026-12-24T02:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "KFC：最新「肯！抵 Deal」（至27/12）",
-      "link": "http://www.jetsoclub.com/2026/12/kfc-deal2712.html",
-      "pubDate": "2026-12-24T02:15:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "第24屆 香港冬日美食節（至28/12）",
-      "link": "http://www.jetsoclub.com/2026/12/24-2812.html",
-      "pubDate": "2026-12-24T02:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "EW Eikowada：開倉",
-      "link": "http://www.jetsoclub.com/2026/12/ew-eikowada.html",
-      "pubDate": "2026-12-24T01:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "韓印紅：BEST健康食品優惠（至30/12）",
-      "link": "http://www.jetsoclub.com/2026/12/best3012.html",
-      "pubDate": "2026-12-24T01:03:26.104Z",
-      "content": ""
-    },
-    {
-      "title": "眼鏡88：名牌鏡架 買1送1（至3/1）",
-      "link": "http://www.jetsoclub.com/2026/12/88-1131.html",
-      "pubDate": "2026-12-24T00:30:00.000Z",
       "content": ""
     }
   ]
