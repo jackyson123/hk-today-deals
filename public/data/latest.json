@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T05:38:02.593Z",
-  "updatedAtHKT": "28/12/2026 下午1:38:04",
+  "updatedAt": "2026-12-28T12:37:18.860Z",
+  "updatedAtHKT": "28/12/2026 下午8:37:19",
   "priceWatchCount": 2768,
   "jetsoCount": 25,
   "priceWatch": [
@@ -20204,7 +20204,7 @@
       "offers": []
     },
     {
-      "code": 173520,
+      "code": "173520",
       "brand": "純一",
       "name": "初榨橄欖油 1公升",
       "category": "米 / 食油 / 罐頭 / 蔬果 / 肉類",
@@ -66832,15 +66832,57 @@
   ],
   "jetso": [
     {
+      "title": "大家樂：蛇羹•臘味飯 2人餐 $99（29-31/12）",
+      "link": "http://www.jetsoclub.com/2026/12/2-9929-3112.html",
+      "pubDate": "2026-12-28T05:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "GODIVA：黑巧克力味軟雪糕 買1送1（29-30/12）",
+      "link": "http://www.jetsoclub.com/2026/12/godiva-1129-3012.html",
+      "pubDate": "2026-12-28T05:15:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "真好城 JHC：買滿$60 送$15現金優惠券",
+      "link": "http://www.jetsoclub.com/2026/12/jhc6015.html",
+      "pubDate": "2026-12-28T05:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "OK便利店：限時優惠（至3/1）",
+      "link": "http://www.jetsoclub.com/2026/12/ok31.html",
+      "pubDate": "2026-12-28T04:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "Châteraisé：隕石泡芙(薄荷朱古力) 買1送1（至7/1）",
+      "link": "http://www.jetsoclub.com/2026/12/chateraise-1171.html",
+      "pubDate": "2026-12-28T04:00:00.000Z",
+      "content": ""
+    },
+    {
       "title": "稻香：深海直送長腳蟹 $198/斤",
       "link": "http://www.jetsoclub.com/2026/12/198.html",
       "pubDate": "2026-12-28T03:30:00.000Z",
       "content": ""
     },
     {
+      "title": "GU：年末減價（至3/1）",
+      "link": "http://www.jetsoclub.com/2026/12/gu31.html",
+      "pubDate": "2026-12-28T03:00:00.000Z",
+      "content": ""
+    },
+    {
       "title": "麥當勞App：年終倒數優惠（至31/12）",
       "link": "http://www.jetsoclub.com/2026/12/app3112.html",
       "pubDate": "2026-12-28T02:45:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "TONYMOLY：2027新年大減價 全場低至3折（至3/1）",
+      "link": "http://www.jetsoclub.com/2026/12/tonymoly2027-331.html",
+      "pubDate": "2026-12-28T02:30:00.000Z",
       "content": ""
     },
     {
@@ -66937,48 +66979,6 @@
       "title": "連接西九文化區和大角嘴的行人通道 12月28日開放",
       "link": "http://www.jetsoclub.com/2026/12/1228.html",
       "pubDate": "2026-12-27T04:17:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "Pizza Hut：限時加推 Pizza買一送一 （至30/12）",
-      "link": "http://www.jetsoclub.com/2026/12/pizza-hut-pizza-3012.html",
-      "pubDate": "2026-12-27T04:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "OK便利店：會員至抵價（至30/12）",
-      "link": "http://www.jetsoclub.com/2026/12/ok3012_0107564454.html",
-      "pubDate": "2026-12-27T03:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "大家樂：Club100會員限定 全日賞（至24/1）",
-      "link": "http://www.jetsoclub.com/2026/12/club100-241.html",
-      "pubDate": "2026-12-27T03:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "渣打信用卡：奇華餅家 賀年糕品 8折優惠（至22/1）",
-      "link": "http://www.jetsoclub.com/2026/12/8221.html",
-      "pubDate": "2026-12-27T02:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "宜家 IKEA：美食站/瑞典餐廳 本月精選（至31/12）",
-      "link": "http://www.jetsoclub.com/2026/12/ikea-3112.html",
-      "pubDate": "2026-12-27T01:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "樓上：最新優惠（27/12）",
-      "link": "http://www.jetsoclub.com/2026/12/2712_0941607866.html",
-      "pubDate": "2026-12-27T00:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "惠康超級市場最新優惠（27/12）",
-      "link": "http://www.jetsoclub.com/2026/12/2712_01039649664.html",
-      "pubDate": "2026-12-27T00:13:59.785Z",
       "content": ""
     }
   ]
