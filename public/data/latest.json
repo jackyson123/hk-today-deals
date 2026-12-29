@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-28T20:37:59.522Z",
-  "updatedAtHKT": "29/12/2026 上午4:38:00",
-  "priceWatchCount": 2768,
+  "updatedAt": "2026-12-29T06:37:43.426Z",
+  "updatedAtHKT": "29/12/2026 下午2:37:44",
+  "priceWatchCount": 2767,
   "jetsoCount": 25,
   "priceWatch": [
     {
@@ -4248,7 +4248,7 @@
       "prices": [
         {
           "store": "PARKNSHOP",
-          "price": "26.00"
+          "price": "24.00"
         }
       ],
       "offers": [
@@ -4726,7 +4726,7 @@
         },
         {
           "store": "AEON",
-          "price": "26.90"
+          "price": "25.90"
         }
       ],
       "offers": [
@@ -9444,7 +9444,7 @@
         },
         {
           "store": "AEON",
-          "text": "買2件$15.50"
+          "text": "買2件$15.50 / 9.00折"
         }
       ]
     },
@@ -9471,7 +9471,12 @@
           "price": "9.90"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000000929",
@@ -9508,6 +9513,10 @@
         {
           "store": "JASONS",
           "text": "買2件$16.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -9546,6 +9555,10 @@
         {
           "store": "JASONS",
           "text": "買2件$19.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -9600,7 +9613,7 @@
         },
         {
           "store": "AEON",
-          "text": "買2件$14.90"
+          "text": "買2件$14.90 / 9.00折"
         }
       ]
     },
@@ -9634,7 +9647,7 @@
         },
         {
           "store": "AEON",
-          "text": "買2件$14.90"
+          "text": "買2件$14.90 / 9.00折"
         }
       ]
     },
@@ -10191,36 +10204,6 @@
       ]
     },
     {
-      "code": "P000005542",
-      "brand": "樂家",
-      "name": "杏仁糖袋裝 113GM",
-      "category": "糖果 / 餅乾 / 小食",
-      "prices": [
-        {
-          "store": "WELLCOME",
-          "price": "29.90"
-        },
-        {
-          "store": "PARKNSHOP",
-          "price": "29.90"
-        },
-        {
-          "store": "JASONS",
-          "price": "29.90"
-        },
-        {
-          "store": "WATSONS",
-          "price": "38.50"
-        }
-      ],
-      "offers": [
-        {
-          "store": "WATSONS",
-          "text": "買2件只需$59.8"
-        }
-      ]
-    },
-    {
       "code": "P000005530",
       "brand": "Baci Perugina",
       "name": "原味榛子夾心朱古力12粒禮盒 150克",
@@ -10504,7 +10487,7 @@
     {
       "code": "P000001643",
       "brand": "好時",
-      "name": "特濃65%可可黑古力 (鐵盒裝) 50克",
+      "name": "特濃65%可可黑朱古力 (鐵盒裝) 50克",
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
         {
@@ -10652,7 +10635,7 @@
     {
       "code": "P000000455",
       "brand": "健達",
-      "name": "朱古力四條裝 50克",
+      "name": "朱古力 4條裝 50克",
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
         {
@@ -11081,7 +11064,7 @@
     {
       "code": "P000005529",
       "brand": "明治",
-      "name": "雪吻香滑牛奶朱古力禮盒 200克",
+      "name": "雪吻香滑牛奶朱古力 (禮盒) 200克",
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
         {
@@ -11153,7 +11136,7 @@
     {
       "code": "P000005543",
       "brand": "蜜思",
-      "name": "雜錦朱古力袋裝 125GM",
+      "name": "雜錦朱古力袋裝 125克",
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
         {
@@ -11219,7 +11202,7 @@
     {
       "code": "P000000948",
       "brand": "雀巢奇巧",
-      "name": "牛奶朱古力威化 41.5克",
+      "name": "牛奶朱古力 41.5克",
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
         {
@@ -11248,7 +11231,7 @@
     },
     {
       "code": "P000005541",
-      "brand": "花街",
+      "brand": "雀巢花街",
       "name": "雜錦朱克力桶 550G",
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
@@ -11326,7 +11309,7 @@
         },
         {
           "store": "PARKNSHOP",
-          "price": "27.90"
+          "price": "26.90"
         },
         {
           "store": "JASONS",
@@ -11435,6 +11418,36 @@
         }
       ],
       "offers": []
+    },
+    {
+      "code": "P000005542",
+      "brand": "樂家",
+      "name": "杏仁糖袋裝 113克",
+      "category": "糖果 / 餅乾 / 小食",
+      "prices": [
+        {
+          "store": "WELLCOME",
+          "price": "29.90"
+        },
+        {
+          "store": "PARKNSHOP",
+          "price": "29.90"
+        },
+        {
+          "store": "JASONS",
+          "price": "29.90"
+        },
+        {
+          "store": "WATSONS",
+          "price": "38.50"
+        }
+      ],
+      "offers": [
+        {
+          "store": "WATSONS",
+          "text": "買2件只需$59.8"
+        }
+      ]
     },
     {
       "code": "P000001450",
@@ -11558,7 +11571,7 @@
     {
       "code": "P000000136",
       "brand": "萬樂珠",
-      "name": "薄荷味 37.5克",
+      "name": "薄荷味糖 37.5克",
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
         {
@@ -12922,6 +12935,10 @@
         },
         {
           "store": "PARKNSHOP",
+          "price": "165.00"
+        },
+        {
+          "store": "JASONS",
           "price": "165.00"
         },
         {
@@ -14317,16 +14334,8 @@
       "category": "糖果 / 餅乾 / 小食",
       "prices": [
         {
-          "store": "WELLCOME",
-          "price": "9.90"
-        },
-        {
           "store": "PARKNSHOP",
           "price": "9.90"
-        },
-        {
-          "store": "JASONS",
-          "price": "10.50"
         },
         {
           "store": "AEON",
@@ -14335,16 +14344,8 @@
       ],
       "offers": [
         {
-          "store": "WELLCOME",
-          "text": "買3件$22.50"
-        },
-        {
           "store": "PARKNSHOP",
           "text": "買3件慳$7.20"
-        },
-        {
-          "store": "JASONS",
-          "text": "買3件$23.80"
         }
       ]
     },
@@ -20204,19 +20205,6 @@
       "offers": []
     },
     {
-      "code": "173520",
-      "brand": "純一",
-      "name": "初榨橄欖油 1公升",
-      "category": "米 / 食油 / 罐頭 / 蔬果 / 肉類",
-      "prices": [
-        {
-          "store": "PARKNSHOP",
-          "price": "138.00"
-        }
-      ],
-      "offers": []
-    },
-    {
       "code": "P000004545",
       "brand": "純一",
       "name": "初榨橄欖油 2公升",
@@ -24312,7 +24300,7 @@
       "offers": [
         {
           "store": "WELLCOME",
-          "text": "買2件$13.00"
+          "text": "買2件$10.90"
         },
         {
           "store": "JASONS",
@@ -24346,7 +24334,7 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "13.90"
+          "price": "11.00"
         },
         {
           "store": "JASONS",
@@ -24801,7 +24789,7 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "16.00"
+          "price": "10.00"
         },
         {
           "store": "JASONS",
@@ -24811,11 +24799,11 @@
       "offers": [
         {
           "store": "WELLCOME",
-          "text": "買3件$33.00"
+          "text": "買3件$29.90"
         },
         {
           "store": "JASONS",
-          "text": "買2件$26.00"
+          "text": "買3件$29.90"
         }
       ]
     },
@@ -25582,7 +25570,12 @@
           "price": "29.90"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "買3件$70.00"
+        }
+      ]
     },
     {
       "code": "P000005472",
@@ -25608,7 +25601,12 @@
           "price": "36.90"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "買3件$100.00"
+        }
+      ]
     },
     {
       "code": "P000005500",
@@ -32169,7 +32167,7 @@
         },
         {
           "store": "AEON",
-          "price": "39.90"
+          "price": "36.90"
         }
       ],
       "offers": [
@@ -34208,6 +34206,10 @@
         {
           "store": "JASONS",
           "text": "買2件$33.00"
+        },
+        {
+          "store": "DCHFOOD",
+          "text": "2件$32.00"
         }
       ]
     },
@@ -35864,7 +35866,7 @@
         },
         {
           "store": "AEON",
-          "price": "15.90"
+          "price": "11.90"
         }
       ],
       "offers": [
@@ -35906,7 +35908,7 @@
         },
         {
           "store": "AEON",
-          "price": "15.90"
+          "price": "11.90"
         }
       ],
       "offers": [
@@ -39712,7 +39714,7 @@
         },
         {
           "store": "AEON",
-          "price": "13.90"
+          "price": "11.90"
         }
       ],
       "offers": [
@@ -43675,8 +43677,16 @@
       ],
       "offers": [
         {
+          "store": "WELLCOME",
+          "text": "買2件$452.80"
+        },
+        {
           "store": "PARKNSHOP",
           "text": "買2件慳$116.00"
+        },
+        {
+          "store": "JASONS",
+          "text": "買2件$452.80"
         }
       ]
     },
@@ -43713,8 +43723,16 @@
       ],
       "offers": [
         {
+          "store": "WELLCOME",
+          "text": "買2件$376.00"
+        },
+        {
           "store": "PARKNSHOP",
           "text": "買2件慳$94.00"
+        },
+        {
+          "store": "JASONS",
+          "text": "買2件$376.00"
         }
       ]
     },
@@ -43878,16 +43896,7 @@
           "price": "110.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000001034",
@@ -43908,16 +43917,7 @@
           "price": "198.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000001018",
@@ -43971,16 +43971,7 @@
           "price": "255.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000003130",
@@ -44050,7 +44041,7 @@
       "offers": [
         {
           "store": "WELLCOME",
-          "text": "買2件$219.00 / 指定產品3件9折"
+          "text": "買2件$219.00"
         },
         {
           "store": "PARKNSHOP",
@@ -44058,7 +44049,7 @@
         },
         {
           "store": "JASONS",
-          "text": "買2件$230.00 / 指定產品3件9折"
+          "text": "買2件$230.00"
         },
         {
           "store": "WATSONS",
@@ -44110,16 +44101,7 @@
           "price": "129.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000000869",
@@ -44174,16 +44156,7 @@
           "price": "92.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000002994",
@@ -44257,7 +44230,7 @@
       "offers": [
         {
           "store": "WELLCOME",
-          "text": "買2件$219.00 / 指定產品3件9折"
+          "text": "買2件$219.00"
         },
         {
           "store": "PARKNSHOP",
@@ -44265,7 +44238,7 @@
         },
         {
           "store": "JASONS",
-          "text": "買2件$230.00 / 指定產品3件9折"
+          "text": "買2件$230.00"
         },
         {
           "store": "WATSONS",
@@ -44308,16 +44281,7 @@
           "price": "205.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000002671",
@@ -44346,16 +44310,7 @@
           "price": "119.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000001012",
@@ -44439,16 +44394,7 @@
           "price": "149.00"
         }
       ],
-      "offers": [
-        {
-          "store": "WELLCOME",
-          "text": "指定產品3件9折"
-        },
-        {
-          "store": "JASONS",
-          "text": "指定產品3件9折"
-        }
-      ]
+      "offers": []
     },
     {
       "code": "P000003642",
@@ -46294,7 +46240,7 @@
         },
         {
           "store": "SASA",
-          "price": "92.00"
+          "price": "131.40"
         },
         {
           "store": "LUNGFUNG",
@@ -46305,6 +46251,10 @@
         {
           "store": "MANNINGS",
           "text": "精選嬰兒產品7折"
+        },
+        {
+          "store": "AEON",
+          "text": "9.50折"
         }
       ]
     },
@@ -46742,6 +46692,10 @@
       "prices": [
         {
           "store": "PARKNSHOP",
+          "price": "31.50"
+        },
+        {
+          "store": "WATSONS",
           "price": "31.50"
         },
         {
@@ -50457,7 +50411,7 @@
         },
         {
           "store": "SASA",
-          "price": "49.00"
+          "price": "52.00"
         },
         {
           "store": "LUNGFUNG",
@@ -51609,7 +51563,7 @@
         },
         {
           "store": "SASA",
-          "price": "29.20"
+          "price": "38.90"
         },
         {
           "store": "LUNGFUNG",
@@ -51745,7 +51699,7 @@
         },
         {
           "store": "MANNINGS",
-          "price": "89.00"
+          "price": "120.00"
         },
         {
           "store": "SASA",
@@ -51943,7 +51897,7 @@
       "prices": [
         {
           "store": "PARKNSHOP",
-          "price": "44.50"
+          "price": "39.00"
         },
         {
           "store": "WATSONS",
@@ -52144,7 +52098,7 @@
         },
         {
           "store": "SASA",
-          "price": "29.90"
+          "price": "36.90"
         },
         {
           "store": "LUNGFUNG",
@@ -52173,7 +52127,7 @@
         },
         {
           "store": "SASA",
-          "price": "29.90"
+          "price": "36.90"
         },
         {
           "store": "LUNGFUNG",
@@ -52415,7 +52369,7 @@
       "prices": [
         {
           "store": "SASA",
-          "price": "76.40"
+          "price": "89.90"
         }
       ],
       "offers": []
@@ -52830,7 +52784,12 @@
           "price": "310.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.50折"
+        }
+      ]
     },
     {
       "code": "P000004844",
@@ -52847,7 +52806,12 @@
           "price": "230.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.50折"
+        }
+      ]
     },
     {
       "code": "P000004848",
@@ -55662,7 +55626,7 @@
       "prices": [
         {
           "store": "WELLCOME",
-          "price": "196.00"
+          "price": "184.00"
         },
         {
           "store": "PARKNSHOP",
@@ -55670,7 +55634,7 @@
         },
         {
           "store": "JASONS",
-          "price": "196.00"
+          "price": "184.00"
         },
         {
           "store": "WATSONS",
@@ -62917,6 +62881,10 @@
         {
           "store": "JASONS",
           "price": "29.00"
+        },
+        {
+          "store": "WATSONS",
+          "price": "28.00"
         }
       ],
       "offers": []
@@ -64207,7 +64175,7 @@
         },
         {
           "store": "AEON",
-          "text": "買6件$52.00"
+          "text": "買6件$52.00 / 9.00折"
         },
         {
           "store": "DCHFOOD",
@@ -64257,7 +64225,7 @@
         },
         {
           "store": "AEON",
-          "text": "買6件$52.00"
+          "text": "買6件$52.00 / 9.00折"
         },
         {
           "store": "DCHFOOD",
@@ -64338,6 +64306,10 @@
         {
           "store": "JASONS",
           "text": "買2件$52.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -64445,6 +64417,10 @@
         {
           "store": "JASONS",
           "text": "買6件$43.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -64490,7 +64466,7 @@
         },
         {
           "store": "AEON",
-          "text": "買10件$93.00"
+          "text": "買10件$93.00 / 9.00折"
         }
       ]
     },
@@ -64532,7 +64508,7 @@
         },
         {
           "store": "AEON",
-          "text": "買4件$34.00"
+          "text": "買4件$34.00 / 9.00折"
         }
       ]
     },
@@ -64574,7 +64550,7 @@
         },
         {
           "store": "AEON",
-          "text": "買4件$34.00"
+          "text": "買4件$34.00 / 9.00折"
         }
       ]
     },
@@ -64729,6 +64705,10 @@
         {
           "store": "JASONS",
           "text": "買2件$85.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -64743,7 +64723,12 @@
           "price": "55.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000002180",
@@ -64797,6 +64782,10 @@
         {
           "store": "JASONS",
           "text": "買2件$80.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -64873,6 +64862,10 @@
         {
           "store": "JASONS",
           "text": "買2件$80.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -65077,7 +65070,12 @@
           "price": "36.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000001298",
@@ -65114,6 +65112,10 @@
         {
           "store": "JASONS",
           "text": "買2件$60.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -65284,7 +65286,12 @@
           "price": "45.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000001183",
@@ -65428,7 +65435,12 @@
           "price": "65.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000002174",
@@ -65437,15 +65449,16 @@
       "category": "酒類",
       "prices": [
         {
-          "store": "PARKNSHOP",
-          "price": "7.50"
-        },
-        {
           "store": "AEON",
           "price": "8.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000000278",
@@ -65466,7 +65479,12 @@
           "price": "48.00"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000000277",
@@ -65500,7 +65518,12 @@
           "price": "13.90"
         }
       ],
-      "offers": []
+      "offers": [
+        {
+          "store": "AEON",
+          "text": "9.00折"
+        }
+      ]
     },
     {
       "code": "P000000699",
@@ -65572,6 +65595,10 @@
         {
           "store": "JASONS",
           "text": "買2件$28.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -65725,6 +65752,10 @@
         {
           "store": "JASONS",
           "text": "買2件$31.00"
+        },
+        {
+          "store": "AEON",
+          "text": "9.00折"
         }
       ]
     },
@@ -66832,6 +66863,66 @@
   ],
   "jetso": [
     {
+      "title": "KFC：年尾「肯！抵 Deal」（至31/12）",
+      "link": "http://www.jetsoclub.com/2026/12/kfc-deal3112.html",
+      "pubDate": "2026-12-29T05:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "名牌運動服飾特賣 低至1折（30/12-4/1）",
+      "link": "http://www.jetsoclub.com/2026/12/13012-41.html",
+      "pubDate": "2026-12-29T04:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "龍豐：每週至抵「豐搶價」 （至4/1）",
+      "link": "http://www.jetsoclub.com/2026/12/41.html",
+      "pubDate": "2026-12-29T03:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "海港薈：鮑魚皇子豬全包宴（至21/1）",
+      "link": "http://www.jetsoclub.com/2026/12/211_0340548068.html",
+      "pubDate": "2026-12-29T02:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "譚仔雲南米線：下午茶限定 $25加配「港式街頭小食」",
+      "link": "http://www.jetsoclub.com/2026/12/25.html",
+      "pubDate": "2026-12-29T02:00:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "759 阿信屋：勁抵價（至30/12）",
+      "link": "http://www.jetsoclub.com/2026/12/759-3012.html",
+      "pubDate": "2026-12-29T00:42:59.902Z",
+      "content": ""
+    },
+    {
+      "title": "7-Eleven：買指定點心 送淳茶舍冷萃日式深蒸綠茶（至1/1）",
+      "link": "http://www.jetsoclub.com/2026/12/7-eleven-11_01065492087.html",
+      "pubDate": "2026-12-29T00:30:00.000Z",
+      "content": ""
+    },
+    {
+      "title": "大家樂：開心星期二 自選煲仔飯2客+飲品 $99（29/12）",
+      "link": "http://www.jetsoclub.com/2026/12/2-992912.html",
+      "pubDate": "2026-12-29T00:13:40.177Z",
+      "content": ""
+    },
+    {
+      "title": "惠康超級市場最新優惠（29/12）",
+      "link": "http://www.jetsoclub.com/2026/12/2912_0617400922.html",
+      "pubDate": "2026-12-28T23:54:30.381Z",
+      "content": ""
+    },
+    {
+      "title": "屈臣氏：自家品牌日 3件88折（29/12）",
+      "link": "http://www.jetsoclub.com/2026/12/3882912.html",
+      "pubDate": "2026-12-28T22:00:00.000Z",
+      "content": ""
+    },
+    {
       "title": "大家樂：蛇羹•臘味飯 2人餐 $99（29-31/12）",
       "link": "http://www.jetsoclub.com/2026/12/2-9929-3112.html",
       "pubDate": "2026-12-28T05:30:00.000Z",
@@ -66919,66 +67010,6 @@
       "title": "惠康超級市場最新優惠（28/12）",
       "link": "http://www.jetsoclub.com/2026/12/2812_01224791405.html",
       "pubDate": "2026-12-28T00:40:57.159Z",
-      "content": ""
-    },
-    {
-      "title": "屈臣氏：最新優惠（28/12）",
-      "link": "http://www.jetsoclub.com/2026/12/2812_01640932054.html",
-      "pubDate": "2026-12-28T00:17:26.363Z",
-      "content": ""
-    },
-    {
-      "title": "百佳超級市場最新優惠（28/12）",
-      "link": "http://www.jetsoclub.com/2026/12/2812_01903065430.html",
-      "pubDate": "2026-12-27T23:48:38.949Z",
-      "content": ""
-    },
-    {
-      "title": "萬寧：今日出位價（28/12）",
-      "link": "http://www.jetsoclub.com/2026/12/2812_0969035080.html",
-      "pubDate": "2026-12-27T23:42:37.522Z",
-      "content": ""
-    },
-    {
-      "title": "MTR Mobile：港鐵即時賞（28/12）",
-      "link": "http://www.jetsoclub.com/2026/12/mtr-mobile2812.html",
-      "pubDate": "2026-12-27T17:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "一粥麵：外賣快閃優惠（28-31/12）",
-      "link": "http://www.jetsoclub.com/2026/12/28-3112.html",
-      "pubDate": "2026-12-27T07:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "AEON：賀年年糕推廣（至24/1）",
-      "link": "http://www.jetsoclub.com/2026/12/aeon241.html",
-      "pubDate": "2026-12-27T06:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "大家樂：會員限定 手機點餐 全日滿$50 減$10（28-31/12）",
-      "link": "http://www.jetsoclub.com/2026/12/50-1028-3112.html",
-      "pubDate": "2026-12-27T06:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "龍豐：每週精選推廣（28/12-3/1）",
-      "link": "http://www.jetsoclub.com/2026/12/2812-31.html",
-      "pubDate": "2026-12-27T05:00:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "爭鮮迴轉壽司：法式焦糖鵝肝 全新升級（28-31/12）",
-      "link": "http://www.jetsoclub.com/2026/12/28-3112_01343585518.html",
-      "pubDate": "2026-12-27T04:30:00.000Z",
-      "content": ""
-    },
-    {
-      "title": "連接西九文化區和大角嘴的行人通道 12月28日開放",
-      "link": "http://www.jetsoclub.com/2026/12/1228.html",
-      "pubDate": "2026-12-27T04:17:00.000Z",
       "content": ""
     }
   ]
